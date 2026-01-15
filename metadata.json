@@ -1,0 +1,7 @@
+{
+  "name": "Smart Medical Scribe",
+  "description": "Real-time AI medical consultation transcription and automated record filling.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
